@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-18",
   "items": [
     {
       "id": 1,
@@ -5220,7 +5220,7 @@
       "id": 746,
       "name": "Wishiwashi",
       "region": "Alola",
-      "releaseDate": "9999-12-31",
+      "releaseDate": "2027-01-19",
       "shinyReleaseDate": "9999-12-31"
     },
     {
@@ -6845,7 +6845,7 @@
       "name": "Tatsugiri",
       "region": "Paldea",
       "releaseDate": "2025-07-15",
-      "shinyReleaseDate": "9999-12-31"
+      "shinyReleaseDate": "2027-01-19"
     },
     {
       "id": 979,
